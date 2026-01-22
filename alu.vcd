@@ -1,0 +1,195 @@
+$date
+	Thu Jan 22 18:21:51 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_alu $end
+$var wire 1 ! carry $end
+$var wire 16 " Y [15:0] $end
+$var reg 16 # A [15:0] $end
+$var reg 16 $ B [15:0] $end
+$var reg 4 % opcode [3:0] $end
+$scope module uut $end
+$var wire 16 & A [15:0] $end
+$var wire 16 ' B [15:0] $end
+$var wire 1 ( adder_sub_carry $end
+$var wire 4 ) opcode [3:0] $end
+$var wire 16 * shift_y [15:0] $end
+$var wire 16 + logic_y [15:0] $end
+$var wire 16 , adder_sub_y [15:0] $end
+$var reg 16 - Y [15:0] $end
+$var reg 1 ! carry $end
+$scope module U_add_sub $end
+$var wire 16 . A [15:0] $end
+$var wire 16 / B [15:0] $end
+$var wire 16 0 Y [15:0] $end
+$var wire 1 ( carry $end
+$var wire 1 1 sub $end
+$var wire 16 2 temp [15:0] $end
+$upscope $end
+$scope module U_logic $end
+$var wire 16 3 A [15:0] $end
+$var wire 16 4 B [15:0] $end
+$var wire 2 5 sel [1:0] $end
+$var reg 16 6 Y [15:0] $end
+$upscope $end
+$scope module U_shift $end
+$var wire 16 7 A [15:0] $end
+$var wire 1 8 dir $end
+$var reg 16 9 Y [15:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111100000 9
+08
+b11110000 7
+b0 6
+b0 5
+b111100001111 4
+b11110000 3
+b111111111111 2
+01
+b111111111111 0
+b111100001111 /
+b11110000 .
+b0 -
+b111111111111 ,
+b0 +
+b111100000 *
+b0 )
+x(
+b111100001111 '
+b11110000 &
+b0 %
+b111100001111 $
+b11110000 #
+b0 "
+0!
+$end
+#10000
+b111111111111 "
+b111111111111 -
+b1111000 *
+b1111000 9
+b111111111111 +
+b111111111111 6
+b1111000111100001 ,
+b1111000111100001 0
+b1111000111100001 2
+18
+b1 5
+11
+b1 %
+b1 )
+#20000
+b111100000 *
+b111100000 9
+b111111111111 ,
+b111111111111 0
+b111111111111 2
+08
+b10 5
+01
+b10 %
+b10 )
+#30000
+b1111111100001111 "
+b1111111100001111 -
+b1111000 *
+b1111000 9
+b1111111100001111 +
+b1111111100001111 6
+b1111000111100001 ,
+b1111000111100001 0
+b1111000111100001 2
+18
+b11 5
+11
+b11 %
+b11 )
+#40000
+x!
+b100011 "
+b100011 -
+08
+b0 5
+01
+b100011 ,
+b100011 0
+b100011 2
+b1000 +
+b1000 6
+b110010 *
+b110010 9
+b100 %
+b100 )
+b1010 $
+b1010 '
+b1010 /
+b1010 4
+b11001 #
+b11001 &
+b11001 .
+b11001 3
+b11001 7
+#50000
+b1111 "
+b1111 -
+b1100 *
+b1100 9
+b11011 +
+b11011 6
+b1111 ,
+b1111 0
+b1111 2
+x!
+18
+b1 5
+11
+b101 %
+b101 )
+#60000
+b0 "
+b0 -
+0!
+08
+b0 5
+01
+b101001 ,
+b101001 0
+b101001 2
+b1010 +
+b1010 6
+b111110 *
+b111110 9
+b1000 %
+b1000 )
+b11111 #
+b11111 &
+b11111 .
+b11111 3
+b11111 7
+#70000
+b1111 *
+b1111 9
+b11111 +
+b11111 6
+b10101 ,
+b10101 0
+b10101 2
+18
+b1 5
+11
+b1001 %
+b1001 )
+#100000
